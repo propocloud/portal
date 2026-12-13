@@ -12,6 +12,7 @@
   :root{
     --ink:#14243B; --ink-soft:#3D5066; --paper:#F1EFE8; --surface:#FFFFFF;
     --accent:#B23A2E; --accent-deep:#8F2D24; --slate:#7A8794; --line:#E2DDD1;
+    --ok:#2E6B4F;
     --display:'Bricolage Grotesque', system-ui, sans-serif;
     --body:'Inter', system-ui, sans-serif;
     --mono:'IBM Plex Mono', ui-monospace, monospace;
@@ -25,7 +26,6 @@
   }
   .wrap{max-width:920px; margin:0 auto;}
 
-  /* ---- Header ---- */
   header{
     display:flex; justify-content:space-between; align-items:flex-end; gap:24px;
     flex-wrap:wrap; padding-bottom:22px; border-bottom:1px solid var(--line);
@@ -38,19 +38,16 @@
     font-family:var(--display); font-weight:800; font-size:clamp(34px,6vw,52px);
     line-height:1.02; letter-spacing:-.015em; margin:0;
   }
-  .lede{ margin:12px 0 0; color:var(--ink-soft); font-size:15px; max-width:46ch;}
+  .lede{ margin:12px 0 0; color:var(--ink-soft); font-size:15px; max-width:50ch;}
   .meta{ text-align:right; font-family:var(--mono); font-size:11px; color:var(--slate);
     line-height:1.8; white-space:nowrap;}
   .meta strong{ color:var(--ink-soft); font-weight:500;}
 
-  /* ---- Tiles ---- */
   main{ margin-top:34px; display:grid; gap:16px;}
   .card{
     background:var(--surface); border:1px solid var(--line); border-radius:14px;
     padding:clamp(22px,3vw,30px); position:relative;
   }
-
-  /* feature (live) tile */
   .feature{ border-left:4px solid var(--accent); }
   .status{
     display:inline-flex; align-items:center; gap:7px; font-family:var(--mono);
@@ -62,26 +59,26 @@
     font-family:var(--display); font-weight:700; font-size:clamp(22px,3.5vw,28px);
     letter-spacing:-.01em; margin:0 0 8px;
   }
-  .card p{ margin:0; color:var(--ink-soft); font-size:14.5px; max-width:58ch;}
-  .chips{ display:flex; flex-wrap:wrap; gap:8px; margin:20px 0 22px;}
+  .card p{ margin:0; color:var(--ink-soft); font-size:14.5px; max-width:60ch;}
+  .chips{ display:flex; flex-wrap:wrap; gap:8px; margin:20px 0 4px;}
   .chip{
     font-family:var(--mono); font-size:11.5px; color:var(--ink-soft);
     background:var(--paper); border:1px solid var(--line); border-radius:999px;
     padding:5px 11px;
   }
-  .cta{
-    display:inline-flex; align-items:center; gap:9px; text-decoration:none;
-    background:var(--accent); color:#fff; font-weight:600; font-size:14.5px;
-    padding:12px 20px; border-radius:10px;
-    transition:background .18s ease, transform .18s ease;
-  }
-  .cta .arrow{ transition:transform .18s ease; }
-  .cta:hover{ background:var(--accent-deep); }
-  .cta:hover .arrow{ transform:translateX(3px); }
-  .cta:focus-visible{ outline:3px solid var(--ink); outline-offset:3px; }
 
-  /* secondary (coming soon) tiles */
-  .grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px;}
+  .checklist{ list-style:none; padding:0; margin:18px 0 0; display:grid; gap:8px;}
+  .checklist li{
+    display:flex; justify-content:space-between; gap:16px; align-items:baseline;
+    font-size:14px; color:var(--ink); padding:10px 12px; border:1px solid var(--line);
+    border-radius:10px; background:var(--paper);
+  }
+  .tag{ font-family:var(--mono); font-size:11px; letter-spacing:.06em; text-transform:uppercase;
+    white-space:nowrap; color:var(--accent-deep);}
+  .tag.done{ color:var(--ok);}
+  .when{ font-family:var(--mono); font-size:11.5px; color:var(--slate); white-space:nowrap;}
+
+  .grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px;}
   .soon{ background:transparent; border-style:dashed; }
   .soon h2{ font-size:19px; color:var(--ink-soft); }
   .soon p{ font-size:13.5px; }
@@ -97,6 +94,7 @@
 
   @media (max-width:560px){
     header{ align-items:flex-start; } .meta{ text-align:left; }
+    .checklist li{ flex-direction:column; gap:4px; }
   }
   @media (prefers-reduced-motion:no-preference){
     .card{ animation:rise .5s cubic-bezier(.2,.7,.2,1) both; }
@@ -112,54 +110,73 @@
       <div>
         <p class="eyebrow">Jefferson Pizza Services Ltd · T/A Domino's Pizza</p>
         <h1>Bookkeeping<br />Portal</h1>
-        <p class="lede">Working documents for the fiscal year ended June 30, 2026. Open a tile to view or complete it.</p>
+        <p class="lede">Where the FY2026 accounts stand, and what is needed from you. Documents are sent to you by email; this page tracks them.</p>
       </div>
       <div class="meta">
         <div><strong>FY2026</strong></div>
         <div>Jul 2025 – Jun 2026</div>
-        <div>Prepared by</div>
+        <div>Updated Dec 13, 2026</div>
         <div><strong>George P. Samuels, CPA</strong></div>
       </div>
     </header>
 
     <main>
-      <!-- LIVE TILE -->
+      <!-- REVIEW PACK STATUS -->
       <section class="card feature">
-        <div class="status"><span class="dot"></span> Live · for your input</div>
-        <h2>Unclassified Items</h2>
-        <p>Payments and deposits across the accounts that we couldn't identify from the bank records alone. For each one, add the payee and a short purpose — we'll classify them from there.</p>
+        <div class="status"><span class="dot"></span> In progress · for your input</div>
+        <h2>FY2026 review pack</h2>
+        <p>Sent to you by email with two workbooks to complete at your own pace: proposed classifications for unidentified payments, and the cheque sequence report. Reply by email or return the completed files.</p>
         <div class="chips">
-          <span class="chip">302 items to review</span>
-          <span class="chip">Jul 2025 – May 2026</span>
-          <span class="chip">Updates as you go</span>
+          <span class="chip">All 12 months received</span>
+          <span class="chip">6 accounts reconciled to June 30</span>
+          <span class="chip">6 questions</span>
+          <span class="chip">7 documents requested</span>
         </div>
-        <a class="cta" href="https://docs.google.com/spreadsheets/d/1IMetMefLE4QrkDsrJoD6xlh6qYBUtXDmcEl6fVBsOE8/edit?usp=sharing" target="_blank" rel="noopener">
-          Open in Google Sheets <span class="arrow">→</span>
-        </a>
+        <ul class="checklist">
+          <li><span>Proposed classifications workbook — confirm or correct</span><span class="tag">Outstanding</span></li>
+          <li><span>Cheque sequence report — status of missing numbers, payee of each cheque</span><span class="tag">Outstanding</span></li>
+          <li><span>Answers to the six questions in the email</span><span class="tag">Outstanding</span></li>
+          <li><span>Requested documents (statements, Domino's reports, merchant and investment statements, year-end details)</span><span class="tag">Outstanding</span></li>
+        </ul>
+      </section>
+
+      <!-- WHAT I NEED THIS MONTH -->
+      <section class="card">
+        <div class="status"><span class="dot"></span> Request calendar</div>
+        <h2>What I need from you, and when</h2>
+        <p>Sending these on time lets the year close soon after June 30 instead of months later.</p>
+        <ul class="checklist">
+          <li><span>Bank exports for all six accounts, cheque images, payee and purpose of each cheque</span><span class="when">Monthly</span></li>
+          <li><span>June statements for all accounts; Domino's statement of balances at June</span><span class="when">July</span></li>
+          <li><span>Inventory count and unpaid bills at June 30</span><span class="when">July</span></li>
+          <li><span>Royalty period reports and merchant statements for the year</span><span class="when">August</span></li>
+          <li><span>July – August statements (payments that cleared after year end)</span><span class="when">September</span></li>
+          <li><span>Investment statements, loans, dividends and bonuses declared</span><span class="when">Before statements</span></li>
+        </ul>
       </section>
 
       <!-- COMING SOON -->
       <div class="grid">
         <section class="card soon">
           <div class="status"><span class="dot"></span> Coming soon</div>
-          <h2>Monthly KPIs</h2>
-          <p>Sales, costs, and key ratios by month across the four stores.</p>
+          <h2>Monthly KPI dashboard</h2>
+          <p>Sales by store, card and cash share, food cost, payroll, royalties check, card fees, cash balances and USD purchases. Opens only for your Google account.</p>
         </section>
         <section class="card soon">
           <div class="status"><span class="dot"></span> Coming soon</div>
-          <h2>Financial Statements</h2>
-          <p>Compiled statements and supporting reports for the year.</p>
+          <h2>Cheque register</h2>
+          <p>Every cheque cleared each month with payee and amount, and any missing or out-of-sequence numbers flagged for your review.</p>
         </section>
         <section class="card soon">
           <div class="status"><span class="dot"></span> Coming soon</div>
-          <h2>Year-End Pack</h2>
-          <p>Reconciliations, schedules, and the close summary for FY2026.</p>
+          <h2>Financial statements &amp; annual report</h2>
+          <p>Draft and final versions for your review and approval, with the letter to the directors and key figures.</p>
         </section>
       </div>
     </main>
 
     <footer>
-      <span>Confidential — access is restricted to authorized accounts.</span>
+      <span>This page holds status only. Documents linked from it open only for authorised Google accounts.</span>
       <span class="mono">ProPoCloud · George P. Samuels, CPA</span>
     </footer>
   </div>
