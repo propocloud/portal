@@ -3,182 +3,29 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Jefferson Pizza Services Ltd — Bookkeeping Portal</title>
 <meta name="robots" content="noindex, nofollow" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<title>Jefferson Pizza Services Ltd — Bookkeeping Portal</title>
+<meta http-equiv="refresh" content="2; url=https://drive.google.com/drive/folders/1yyXeWoKIcsSqjIPh6N96YmJreQmcge4a" />
 <style>
-  :root{
-    --ink:#14243B; --ink-soft:#3D5066; --paper:#F1EFE8; --surface:#FFFFFF;
-    --accent:#B23A2E; --accent-deep:#8F2D24; --slate:#7A8794; --line:#E2DDD1;
-    --ok:#2E6B4F;
-    --display:'Bricolage Grotesque', system-ui, sans-serif;
-    --body:'Inter', system-ui, sans-serif;
-    --mono:'IBM Plex Mono', ui-monospace, monospace;
-  }
-  *{box-sizing:border-box;}
-  html,body{margin:0;}
-  body{
-    background:var(--paper); color:var(--ink); font-family:var(--body);
-    line-height:1.5; -webkit-font-smoothing:antialiased;
-    padding:clamp(20px,5vw,64px);
-  }
-  .wrap{max-width:920px; margin:0 auto;}
-
-  header{
-    display:flex; justify-content:space-between; align-items:flex-end; gap:24px;
-    flex-wrap:wrap; padding-bottom:22px; border-bottom:1px solid var(--line);
-  }
-  .eyebrow{
-    font-family:var(--mono); font-size:11px; letter-spacing:.14em; text-transform:uppercase;
-    color:var(--accent-deep); margin:0 0 14px;
-  }
-  h1{
-    font-family:var(--display); font-weight:800; font-size:clamp(34px,6vw,52px);
-    line-height:1.02; letter-spacing:-.015em; margin:0;
-  }
-  .lede{ margin:12px 0 0; color:var(--ink-soft); font-size:15px; max-width:50ch;}
-  .meta{ text-align:right; font-family:var(--mono); font-size:11px; color:var(--slate);
-    line-height:1.8; white-space:nowrap;}
-  .meta strong{ color:var(--ink-soft); font-weight:500;}
-
-  main{ margin-top:34px; display:grid; gap:16px;}
-  .card{
-    background:var(--surface); border:1px solid var(--line); border-radius:14px;
-    padding:clamp(22px,3vw,30px); position:relative;
-  }
-  .feature{ border-left:4px solid var(--accent); }
-  .status{
-    display:inline-flex; align-items:center; gap:7px; font-family:var(--mono);
-    font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--accent-deep);
-    margin-bottom:16px;
-  }
-  .dot{ width:8px; height:8px; border-radius:50%; background:var(--accent); }
-  .card h2{
-    font-family:var(--display); font-weight:700; font-size:clamp(22px,3.5vw,28px);
-    letter-spacing:-.01em; margin:0 0 8px;
-  }
-  .card p{ margin:0; color:var(--ink-soft); font-size:14.5px; max-width:60ch;}
-  .chips{ display:flex; flex-wrap:wrap; gap:8px; margin:20px 0 4px;}
-  .chip{
-    font-family:var(--mono); font-size:11.5px; color:var(--ink-soft);
-    background:var(--paper); border:1px solid var(--line); border-radius:999px;
-    padding:5px 11px;
-  }
-
-  .checklist{ list-style:none; padding:0; margin:18px 0 0; display:grid; gap:8px;}
-  .checklist li{
-    display:flex; justify-content:space-between; gap:16px; align-items:baseline;
-    font-size:14px; color:var(--ink); padding:10px 12px; border:1px solid var(--line);
-    border-radius:10px; background:var(--paper);
-  }
-  .tag{ font-family:var(--mono); font-size:11px; letter-spacing:.06em; text-transform:uppercase;
-    white-space:nowrap; color:var(--accent-deep);}
-  .tag.done{ color:var(--ok);}
-  .when{ font-family:var(--mono); font-size:11.5px; color:var(--slate); white-space:nowrap;}
-
-  .grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px;}
-  .soon{ background:transparent; border-style:dashed; }
-  .soon h2{ font-size:19px; color:var(--ink-soft); }
-  .soon p{ font-size:13.5px; }
-  .soon .status{ color:var(--slate); }
-  .soon .dot{ background:var(--slate); }
-
-  footer{
-    margin-top:38px; padding-top:20px; border-top:1px solid var(--line);
-    display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap;
-    font-size:12px; color:var(--slate);
-  }
-  footer .mono{ font-family:var(--mono); }
-
-  @media (max-width:560px){
-    header{ align-items:flex-start; } .meta{ text-align:left; }
-    .checklist li{ flex-direction:column; gap:4px; }
-  }
-  @media (prefers-reduced-motion:no-preference){
-    .card{ animation:rise .5s cubic-bezier(.2,.7,.2,1) both; }
-    .card:nth-child(2){ animation-delay:.06s; }
-    .card:nth-child(3){ animation-delay:.1s; }
-    @keyframes rise{ from{opacity:0; transform:translateY(10px);} to{opacity:1; transform:none;} }
-  }
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
+    background:#F1EFE8;color:#14243B;font-family:system-ui,-apple-system,Segoe UI,sans-serif;padding:24px;}
+  .card{background:#fff;border:1px solid #E2DDD1;border-left:4px solid #B23A2E;border-radius:14px;
+    padding:32px;max-width:460px;}
+  .eyebrow{font:500 11px/1 ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#8F2D24;margin:0 0 14px;}
+  h1{margin:0 0 10px;font-size:28px;}
+  p{margin:0 0 20px;color:#3D5066;font-size:15px;line-height:1.5;}
+  a{display:inline-block;background:#B23A2E;color:#fff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:10px;}
+  a:hover{background:#8F2D24;}
+  small{display:block;margin-top:18px;color:#7A8794;font-size:12px;}
 </style>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <div>
-        <p class="eyebrow">Jefferson Pizza Services Ltd · T/A Domino's Pizza</p>
-        <h1>Bookkeeping<br />Portal</h1>
-        <p class="lede">Where the FY2026 accounts stand, and what is needed from you. Documents are sent to you by email; this page tracks them.</p>
-      </div>
-      <div class="meta">
-        <div><strong>FY2026</strong></div>
-        <div>Jul 2025 – Jun 2026</div>
-        <div>Updated Dec 13, 2026</div>
-        <div><strong>George P. Samuels, CPA</strong></div>
-      </div>
-    </header>
-
-    <main>
-      <!-- REVIEW PACK STATUS -->
-      <section class="card feature">
-        <div class="status"><span class="dot"></span> In progress · for your input</div>
-        <h2>FY2026 review pack</h2>
-        <p>Sent to you by email with two workbooks to complete at your own pace: proposed classifications for unidentified payments, and the cheque sequence report. Reply by email or return the completed files.</p>
-        <div class="chips">
-          <span class="chip">All 12 months received</span>
-          <span class="chip">6 accounts reconciled to June 30</span>
-          <span class="chip">6 questions</span>
-          <span class="chip">7 documents requested</span>
-        </div>
-        <ul class="checklist">
-          <li><span>Proposed classifications workbook — confirm or correct</span><span class="tag">Outstanding</span></li>
-          <li><span>Cheque sequence report — status of missing numbers, payee of each cheque</span><span class="tag">Outstanding</span></li>
-          <li><span>Answers to the six questions in the email</span><span class="tag">Outstanding</span></li>
-          <li><span>Requested documents (statements, Domino's reports, merchant and investment statements, year-end details)</span><span class="tag">Outstanding</span></li>
-        </ul>
-      </section>
-
-      <!-- WHAT I NEED THIS MONTH -->
-      <section class="card">
-        <div class="status"><span class="dot"></span> Request calendar</div>
-        <h2>What I need from you, and when</h2>
-        <p>Sending these on time lets the year close soon after June 30 instead of months later.</p>
-        <ul class="checklist">
-          <li><span>Bank exports for all six accounts, cheque images, payee and purpose of each cheque</span><span class="when">Monthly</span></li>
-          <li><span>June statements for all accounts; Domino's statement of balances at June</span><span class="when">July</span></li>
-          <li><span>Inventory count and unpaid bills at June 30</span><span class="when">July</span></li>
-          <li><span>Royalty period reports and merchant statements for the year</span><span class="when">August</span></li>
-          <li><span>July – August statements (payments that cleared after year end)</span><span class="when">September</span></li>
-          <li><span>Investment statements, loans, dividends and bonuses declared</span><span class="when">Before statements</span></li>
-        </ul>
-      </section>
-
-      <!-- COMING SOON -->
-      <div class="grid">
-        <section class="card soon">
-          <div class="status"><span class="dot"></span> Coming soon</div>
-          <h2>Monthly KPI dashboard</h2>
-          <p>Sales by store, card and cash share, food cost, payroll, royalties check, card fees, cash balances and USD purchases. Opens only for your Google account.</p>
-        </section>
-        <section class="card soon">
-          <div class="status"><span class="dot"></span> Coming soon</div>
-          <h2>Cheque register</h2>
-          <p>Every cheque cleared each month with payee and amount, and any missing or out-of-sequence numbers flagged for your review.</p>
-        </section>
-        <section class="card soon">
-          <div class="status"><span class="dot"></span> Coming soon</div>
-          <h2>Financial statements &amp; annual report</h2>
-          <p>Draft and final versions for your review and approval, with the letter to the directors and key figures.</p>
-        </section>
-      </div>
-    </main>
-
-    <footer>
-      <span>This page holds status only. Documents linked from it open only for authorised Google accounts.</span>
-      <span class="mono">ProPoCloud · George P. Samuels, CPA</span>
-    </footer>
+  <div class="card">
+    <p class="eyebrow">Jefferson Pizza Services Ltd · T/A Domino's Pizza</p>
+    <h1>Bookkeeping Portal</h1>
+    <p>Taking you to your secure portal. Sign in with your Google account to continue.</p>
+    <a href="https://drive.google.com/drive/folders/1yyXeWoKIcsSqjIPh6N96YmJreQmcge4a">Open my portal →</a>
+    <small>Access is limited to authorised Google accounts. George P. Samuels, CPA</small>
   </div>
 </body>
 </html>
